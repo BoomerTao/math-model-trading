@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "AMZN": {
-      "qty": 110.35894356055448,
-      "avg_price": 267.57372244262694,
-      "entry_time": "2026-11-13 20:40:36 UTC"
-    },
     "MSFT": {
-      "qty": 56.43287979974322,
-      "avg_price": 523.2615,
-      "entry_time": "2026-11-13 20:40:36 UTC"
+      "qty": 60.14426538084387,
+      "avg_price": 475.69772145080566,
+      "entry_time": "2026-12-02 14:59:11 UTC"
     },
-    "CEG": {
-      "qty": 104.45985851690811,
-      "avg_price": 282.5411938934326,
-      "entry_time": "2026-11-13 20:58:47 UTC"
+    "IREN": {
+      "qty": 1812.1794922656597,
+      "avg_price": 15.787889732837677,
+      "entry_time": "2026-12-02 14:59:11 UTC"
+    },
+    "APLD": {
+      "qty": 1870.254543845162,
+      "avg_price": 15.297644961833953,
+      "entry_time": "2026-12-02 14:59:11 UTC"
     }
   },
   "trade_history": [
@@ -1441,7 +1441,64 @@
       "exec_price": 282.54,
       "total_value": 29514.21,
       "reason": "Top #3 rank allocation (P(Up)=57.1%)"
+    },
+    {
+      "timestamp": "2026-12-02 14:59:11 UTC",
+      "action": "SELL",
+      "ticker": "AMZN",
+      "shares": 110.3589,
+      "exec_price": 267.44,
+      "total_value": 29513.98,
+      "realized_pnl": -15.18,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-02 14:59:11 UTC",
+      "action": "SELL",
+      "ticker": "MSFT",
+      "shares": 56.4329,
+      "exec_price": 475.22,
+      "total_value": 26818.16,
+      "realized_pnl": -2710.99,
+      "reason": "Stop-loss hit (-9.1% <= -5%)"
+    },
+    {
+      "timestamp": "2026-12-02 14:59:11 UTC",
+      "action": "SELL",
+      "ticker": "CEG",
+      "shares": 104.4599,
+      "exec_price": 282.4,
+      "total_value": 29499.33,
+      "realized_pnl": -14.88,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-02 14:59:11 UTC",
+      "action": "BUY",
+      "ticker": "MSFT",
+      "shares": 60.1443,
+      "exec_price": 475.7,
+      "total_value": 28610.49,
+      "reason": "Top #1 rank allocation (P(Up)=61.6%)"
+    },
+    {
+      "timestamp": "2026-12-02 14:59:11 UTC",
+      "action": "BUY",
+      "ticker": "IREN",
+      "shares": 1812.1795,
+      "exec_price": 15.79,
+      "total_value": 28610.49,
+      "reason": "Top #2 rank allocation (P(Up)=61.8%)"
+    },
+    {
+      "timestamp": "2026-12-02 14:59:11 UTC",
+      "action": "BUY",
+      "ticker": "APLD",
+      "shares": 1870.2545,
+      "exec_price": 15.3,
+      "total_value": 28610.49,
+      "reason": "Top #3 rank allocation (P(Up)=65.9%)"
     }
   ],
-  "last_updated": "2026-11-13T20:58:47.884623+00:00"
+  "last_updated": "2026-12-02T14:59:11.922335+00:00"
 }
