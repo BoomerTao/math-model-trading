@@ -1,21 +1,21 @@
 {
   "initial_cash": 100000.0,
-  "cash": 0.0,
+  "cash": 0.11,
   "positions": {
-    "MDB": {
-      "qty": 105.52525279672508,
-      "avg_price": 271.0154448852539,
-      "entry_time": "2026-12-03 16:04:19 UTC"
-    },
-    "AMZN": {
-      "qty": 108.90646877698194,
-      "avg_price": 262.60123622131346,
-      "entry_time": "2026-12-03 16:04:19 UTC"
-    },
     "NVDA": {
       "qty": 188.404143108602,
       "avg_price": 151.79586122131346,
       "entry_time": "2026-12-03 16:04:19 UTC"
+    },
+    "GOOGL": {
+      "qty": 97.96833065619174,
+      "avg_price": 291.7758198852539,
+      "entry_time": "2026-12-03 16:48:22 UTC"
+    },
+    "SMCI": {
+      "qty": 1116.9079293525997,
+      "avg_price": 25.592789923667905,
+      "entry_time": "2026-12-03 16:48:22 UTC"
     }
   },
   "trade_history": [
@@ -1555,7 +1555,45 @@
       "exec_price": 151.8,
       "total_value": 28598.97,
       "reason": "Top #3 rank allocation (P(Up)=48.4%)"
+    },
+    {
+      "timestamp": "2026-12-03 16:48:22 UTC",
+      "action": "SELL",
+      "ticker": "MDB",
+      "shares": 105.5253,
+      "exec_price": 270.88,
+      "total_value": 28585.15,
+      "realized_pnl": -13.82,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 16:48:22 UTC",
+      "action": "SELL",
+      "ticker": "AMZN",
+      "shares": 108.9065,
+      "exec_price": 262.47,
+      "total_value": 28584.54,
+      "realized_pnl": -14.43,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 16:48:22 UTC",
+      "action": "BUY",
+      "ticker": "GOOGL",
+      "shares": 97.9683,
+      "exec_price": 291.78,
+      "total_value": 28584.79,
+      "reason": "Top #2 rank allocation (P(Up)=59.1%)"
+    },
+    {
+      "timestamp": "2026-12-03 16:48:22 UTC",
+      "action": "BUY",
+      "ticker": "SMCI",
+      "shares": 1116.9079,
+      "exec_price": 25.59,
+      "total_value": 28584.79,
+      "reason": "Top #3 rank allocation (P(Up)=54.6%)"
     }
   ],
-  "last_updated": "2026-12-03T16:04:19.733811+00:00"
+  "last_updated": "2026-12-03T16:48:22.699558+00:00"
 }
