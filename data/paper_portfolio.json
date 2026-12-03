@@ -1,21 +1,21 @@
 {
   "initial_cash": 100000.0,
-  "cash": 0.11,
+  "cash": 0.0,
   "positions": {
-    "NVDA": {
-      "qty": 188.404143108602,
-      "avg_price": 151.79586122131346,
-      "entry_time": "2026-12-03 16:04:19 UTC"
+    "PLTR": {
+      "qty": 155.35431389981477,
+      "avg_price": 183.93191633605957,
+      "entry_time": "2026-12-03 18:39:44 UTC"
     },
-    "GOOGL": {
-      "qty": 97.96833065619174,
-      "avg_price": 291.7758198852539,
-      "entry_time": "2026-12-03 16:48:22 UTC"
+    "ASML": {
+      "qty": 21.777679333394875,
+      "avg_price": 1312.1056761474608,
+      "entry_time": "2026-12-03 18:39:44 UTC"
     },
-    "SMCI": {
-      "qty": 1116.9079293525997,
-      "avg_price": 25.592789923667905,
-      "entry_time": "2026-12-03 16:48:22 UTC"
+    "DELL": {
+      "qty": 79.96734153907963,
+      "avg_price": 357.3285688934326,
+      "entry_time": "2026-12-03 18:39:44 UTC"
     }
   },
   "trade_history": [
@@ -1593,7 +1593,64 @@
       "exec_price": 25.59,
       "total_value": 28584.79,
       "reason": "Top #3 rank allocation (P(Up)=54.6%)"
+    },
+    {
+      "timestamp": "2026-12-03 18:39:44 UTC",
+      "action": "SELL",
+      "ticker": "NVDA",
+      "shares": 188.4041,
+      "exec_price": 151.72,
+      "total_value": 28585.45,
+      "realized_pnl": -13.52,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 18:39:44 UTC",
+      "action": "SELL",
+      "ticker": "GOOGL",
+      "shares": 97.9683,
+      "exec_price": 291.63,
+      "total_value": 28570.91,
+      "realized_pnl": -13.88,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 18:39:44 UTC",
+      "action": "SELL",
+      "ticker": "SMCI",
+      "shares": 1116.9079,
+      "exec_price": 25.58,
+      "total_value": 28567.38,
+      "realized_pnl": -17.41,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 18:39:44 UTC",
+      "action": "BUY",
+      "ticker": "PLTR",
+      "shares": 155.3543,
+      "exec_price": 183.93,
+      "total_value": 28574.62,
+      "reason": "Top #1 rank allocation (P(Up)=55.9%)"
+    },
+    {
+      "timestamp": "2026-12-03 18:39:44 UTC",
+      "action": "BUY",
+      "ticker": "ASML",
+      "shares": 21.7777,
+      "exec_price": 1312.11,
+      "total_value": 28574.62,
+      "reason": "Top #2 rank allocation (P(Up)=55.3%)"
+    },
+    {
+      "timestamp": "2026-12-03 18:39:44 UTC",
+      "action": "BUY",
+      "ticker": "DELL",
+      "shares": 79.9673,
+      "exec_price": 357.33,
+      "total_value": 28574.62,
+      "reason": "Top #3 rank allocation (P(Up)=58.5%)"
     }
   ],
-  "last_updated": "2026-12-03T16:48:22.699558+00:00"
+  "last_updated": "2026-12-03T18:39:44.143566+00:00"
 }
