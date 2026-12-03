@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "MSFT": {
-      "qty": 60.14426538084387,
-      "avg_price": 475.69772145080566,
-      "entry_time": "2026-12-02 14:59:11 UTC"
+    "MDB": {
+      "qty": 105.52525279672508,
+      "avg_price": 271.0154448852539,
+      "entry_time": "2026-12-03 16:04:19 UTC"
     },
-    "IREN": {
-      "qty": 1812.1794922656597,
-      "avg_price": 15.787889732837677,
-      "entry_time": "2026-12-02 14:59:11 UTC"
+    "AMZN": {
+      "qty": 108.90646877698194,
+      "avg_price": 262.60123622131346,
+      "entry_time": "2026-12-03 16:04:19 UTC"
     },
-    "APLD": {
-      "qty": 1870.254543845162,
-      "avg_price": 15.297644961833953,
-      "entry_time": "2026-12-02 14:59:11 UTC"
+    "NVDA": {
+      "qty": 188.404143108602,
+      "avg_price": 151.79586122131346,
+      "entry_time": "2026-12-03 16:04:19 UTC"
     }
   },
   "trade_history": [
@@ -1498,7 +1498,64 @@
       "exec_price": 15.3,
       "total_value": 28610.49,
       "reason": "Top #3 rank allocation (P(Up)=65.9%)"
+    },
+    {
+      "timestamp": "2026-12-03 16:04:19 UTC",
+      "action": "SELL",
+      "ticker": "MSFT",
+      "shares": 60.1443,
+      "exec_price": 475.46,
+      "total_value": 28596.32,
+      "realized_pnl": -14.17,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 16:04:19 UTC",
+      "action": "SELL",
+      "ticker": "IREN",
+      "shares": 1812.1795,
+      "exec_price": 15.78,
+      "total_value": 28600.01,
+      "realized_pnl": -10.48,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 16:04:19 UTC",
+      "action": "SELL",
+      "ticker": "APLD",
+      "shares": 1870.2545,
+      "exec_price": 15.29,
+      "total_value": 28600.59,
+      "realized_pnl": -9.9,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 16:04:19 UTC",
+      "action": "BUY",
+      "ticker": "MDB",
+      "shares": 105.5253,
+      "exec_price": 271.02,
+      "total_value": 28598.97,
+      "reason": "Top #1 rank allocation (P(Up)=53.6%)"
+    },
+    {
+      "timestamp": "2026-12-03 16:04:19 UTC",
+      "action": "BUY",
+      "ticker": "AMZN",
+      "shares": 108.9065,
+      "exec_price": 262.6,
+      "total_value": 28598.97,
+      "reason": "Top #2 rank allocation (P(Up)=55.6%)"
+    },
+    {
+      "timestamp": "2026-12-03 16:04:19 UTC",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 188.4041,
+      "exec_price": 151.8,
+      "total_value": 28598.97,
+      "reason": "Top #3 rank allocation (P(Up)=48.4%)"
     }
   ],
-  "last_updated": "2026-12-02T14:59:11.922335+00:00"
+  "last_updated": "2026-12-03T16:04:19.733811+00:00"
 }
