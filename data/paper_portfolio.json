@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "PLTR": {
-      "qty": 155.35431389981477,
-      "avg_price": 183.93191633605957,
-      "entry_time": "2026-12-03 18:39:44 UTC"
-    },
-    "ASML": {
-      "qty": 21.777679333394875,
-      "avg_price": 1312.1056761474608,
-      "entry_time": "2026-12-03 18:39:44 UTC"
-    },
     "DELL": {
       "qty": 79.96734153907963,
       "avg_price": 357.3285688934326,
       "entry_time": "2026-12-03 18:39:44 UTC"
+    },
+    "NVDA": {
+      "qty": 188.14915705569464,
+      "avg_price": 151.79586122131346,
+      "entry_time": "2026-12-03 19:24:48 UTC"
+    },
+    "WDC": {
+      "qty": 88.32276577926892,
+      "avg_price": 323.3616122131347,
+      "entry_time": "2026-12-03 19:24:48 UTC"
     }
   },
   "trade_history": [
@@ -1650,7 +1650,45 @@
       "exec_price": 357.33,
       "total_value": 28574.62,
       "reason": "Top #3 rank allocation (P(Up)=58.5%)"
+    },
+    {
+      "timestamp": "2026-12-03 19:24:48 UTC",
+      "action": "SELL",
+      "ticker": "PLTR",
+      "shares": 155.3543,
+      "exec_price": 183.84,
+      "total_value": 28560.03,
+      "realized_pnl": -14.58,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 19:24:48 UTC",
+      "action": "SELL",
+      "ticker": "ASML",
+      "shares": 21.7777,
+      "exec_price": 1311.45,
+      "total_value": 28560.42,
+      "realized_pnl": -14.19,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-03 19:24:48 UTC",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 188.1492,
+      "exec_price": 151.8,
+      "total_value": 28560.26,
+      "reason": "Top #1 rank allocation (P(Up)=55.5%)"
+    },
+    {
+      "timestamp": "2026-12-03 19:24:48 UTC",
+      "action": "BUY",
+      "ticker": "WDC",
+      "shares": 88.3228,
+      "exec_price": 323.36,
+      "total_value": 28560.19,
+      "reason": "Top #3 rank allocation (P(Up)=58.1%)"
     }
   ],
-  "last_updated": "2026-12-03T18:39:44.143566+00:00"
+  "last_updated": "2026-12-03T19:24:48.161864+00:00"
 }
