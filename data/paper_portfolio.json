@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "DELL": {
-      "qty": 79.96734153907963,
-      "avg_price": 357.3285688934326,
-      "entry_time": "2026-12-03 18:39:44 UTC"
+    "AMAT": {
+      "qty": 93.59371010308654,
+      "avg_price": 305.0524438934326,
+      "entry_time": "2026-12-17 18:39:02 UTC"
     },
-    "NVDA": {
-      "qty": 188.14915705569464,
-      "avg_price": 151.79586122131346,
-      "entry_time": "2026-12-03 19:24:48 UTC"
+    "CRWD": {
+      "qty": 121.3657170355734,
+      "avg_price": 235.24756988525388,
+      "entry_time": "2026-12-17 18:39:02 UTC"
     },
-    "WDC": {
-      "qty": 88.32276577926892,
-      "avg_price": 323.3616122131347,
-      "entry_time": "2026-12-03 19:24:48 UTC"
+    "MU": {
+      "qty": 35.591267565341425,
+      "avg_price": 802.1908730163574,
+      "entry_time": "2026-12-17 18:39:02 UTC"
     }
   },
   "trade_history": [
@@ -1688,7 +1688,64 @@
       "exec_price": 323.36,
       "total_value": 28560.19,
       "reason": "Top #3 rank allocation (P(Up)=58.1%)"
+    },
+    {
+      "timestamp": "2026-12-17 18:39:02 UTC",
+      "action": "SELL",
+      "ticker": "DELL",
+      "shares": 79.9673,
+      "exec_price": 357.15,
+      "total_value": 28560.44,
+      "realized_pnl": -14.17,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 18:39:02 UTC",
+      "action": "SELL",
+      "ticker": "NVDA",
+      "shares": 188.1492,
+      "exec_price": 151.72,
+      "total_value": 28546.76,
+      "realized_pnl": -13.5,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 18:39:02 UTC",
+      "action": "SELL",
+      "ticker": "WDC",
+      "shares": 88.3228,
+      "exec_price": 323.2,
+      "total_value": 28545.77,
+      "realized_pnl": -14.42,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 18:39:02 UTC",
+      "action": "BUY",
+      "ticker": "AMAT",
+      "shares": 93.5937,
+      "exec_price": 305.05,
+      "total_value": 28550.99,
+      "reason": "Top #1 rank allocation (P(Up)=57.1%)"
+    },
+    {
+      "timestamp": "2026-12-17 18:39:02 UTC",
+      "action": "BUY",
+      "ticker": "CRWD",
+      "shares": 121.3657,
+      "exec_price": 235.25,
+      "total_value": 28550.99,
+      "reason": "Top #2 rank allocation (P(Up)=54.0%)"
+    },
+    {
+      "timestamp": "2026-12-17 18:39:02 UTC",
+      "action": "BUY",
+      "ticker": "MU",
+      "shares": 35.5913,
+      "exec_price": 802.19,
+      "total_value": 28550.99,
+      "reason": "Top #3 rank allocation (P(Up)=57.2%)"
     }
   ],
-  "last_updated": "2026-12-03T19:24:48.161864+00:00"
+  "last_updated": "2026-12-17T18:39:02.610193+00:00"
 }
