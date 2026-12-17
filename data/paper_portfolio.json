@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "CRWD": {
-      "qty": 121.3657170355734,
-      "avg_price": 235.24756988525388,
-      "entry_time": "2026-12-17 18:39:02 UTC"
+    "CEG": {
+      "qty": 113.14633688446783,
+      "avg_price": 252.12599999999998,
+      "entry_time": "2026-12-17 20:59:49 UTC"
     },
-    "ANET": {
-      "qty": 139.74018289305553,
-      "avg_price": 204.21205561065673,
-      "entry_time": "2026-12-17 19:14:31 UTC"
+    "AVGO": {
+      "qty": 79.05311487714371,
+      "avg_price": 360.8603326721191,
+      "entry_time": "2026-12-17 20:59:49 UTC"
     },
-    "MDB": {
-      "qty": 110.01843084278579,
-      "avg_price": 259.379625,
-      "entry_time": "2026-12-17 19:14:31 UTC"
+    "SNOW": {
+      "qty": 101.52710952029085,
+      "avg_price": 280.98041633605953,
+      "entry_time": "2026-12-17 20:59:49 UTC"
     }
   },
   "trade_history": [
@@ -1783,7 +1783,64 @@
       "exec_price": 259.38,
       "total_value": 28536.54,
       "reason": "Top #3 rank allocation (P(Up)=59.0%)"
+    },
+    {
+      "timestamp": "2026-12-17 20:59:49 UTC",
+      "action": "SELL",
+      "ticker": "CRWD",
+      "shares": 121.3657,
+      "exec_price": 235.13,
+      "total_value": 28537.01,
+      "realized_pnl": -13.98,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 20:59:49 UTC",
+      "action": "SELL",
+      "ticker": "ANET",
+      "shares": 139.7402,
+      "exec_price": 204.11,
+      "total_value": 28522.07,
+      "realized_pnl": -14.56,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 20:59:49 UTC",
+      "action": "SELL",
+      "ticker": "MDB",
+      "shares": 110.0184,
+      "exec_price": 259.25,
+      "total_value": 28522.31,
+      "realized_pnl": -14.23,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 20:59:49 UTC",
+      "action": "BUY",
+      "ticker": "CEG",
+      "shares": 113.1463,
+      "exec_price": 252.13,
+      "total_value": 28527.13,
+      "reason": "Top #1 rank allocation (P(Up)=60.3%)"
+    },
+    {
+      "timestamp": "2026-12-17 20:59:49 UTC",
+      "action": "BUY",
+      "ticker": "AVGO",
+      "shares": 79.0531,
+      "exec_price": 360.86,
+      "total_value": 28527.13,
+      "reason": "Top #2 rank allocation (P(Up)=64.4%)"
+    },
+    {
+      "timestamp": "2026-12-17 20:59:49 UTC",
+      "action": "BUY",
+      "ticker": "SNOW",
+      "shares": 101.5271,
+      "exec_price": 280.98,
+      "total_value": 28527.13,
+      "reason": "Top #3 rank allocation (P(Up)=56.1%)"
     }
   ],
-  "last_updated": "2026-12-17T19:14:31.490309+00:00"
+  "last_updated": "2026-12-17T20:59:49.662115+00:00"
 }
