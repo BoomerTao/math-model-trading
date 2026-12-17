@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "AMAT": {
-      "qty": 93.59371010308654,
-      "avg_price": 305.0524438934326,
-      "entry_time": "2026-12-17 18:39:02 UTC"
-    },
     "CRWD": {
       "qty": 121.3657170355734,
       "avg_price": 235.24756988525388,
       "entry_time": "2026-12-17 18:39:02 UTC"
     },
-    "MU": {
-      "qty": 35.591267565341425,
-      "avg_price": 802.1908730163574,
-      "entry_time": "2026-12-17 18:39:02 UTC"
+    "ANET": {
+      "qty": 139.74018289305553,
+      "avg_price": 204.21205561065673,
+      "entry_time": "2026-12-17 19:14:31 UTC"
+    },
+    "MDB": {
+      "qty": 110.01843084278579,
+      "avg_price": 259.379625,
+      "entry_time": "2026-12-17 19:14:31 UTC"
     }
   },
   "trade_history": [
@@ -1745,7 +1745,45 @@
       "exec_price": 802.19,
       "total_value": 28550.99,
       "reason": "Top #3 rank allocation (P(Up)=57.2%)"
+    },
+    {
+      "timestamp": "2026-12-17 19:14:31 UTC",
+      "action": "SELL",
+      "ticker": "AMAT",
+      "shares": 93.5937,
+      "exec_price": 304.9,
+      "total_value": 28536.49,
+      "realized_pnl": -14.5,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 19:14:31 UTC",
+      "action": "SELL",
+      "ticker": "MU",
+      "shares": 35.5913,
+      "exec_price": 801.79,
+      "total_value": 28536.68,
+      "realized_pnl": -14.31,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-17 19:14:31 UTC",
+      "action": "BUY",
+      "ticker": "ANET",
+      "shares": 139.7402,
+      "exec_price": 204.21,
+      "total_value": 28536.63,
+      "reason": "Top #2 rank allocation (P(Up)=59.2%)"
+    },
+    {
+      "timestamp": "2026-12-17 19:14:31 UTC",
+      "action": "BUY",
+      "ticker": "MDB",
+      "shares": 110.0184,
+      "exec_price": 259.38,
+      "total_value": 28536.54,
+      "reason": "Top #3 rank allocation (P(Up)=59.0%)"
     }
   ],
-  "last_updated": "2026-12-17T18:39:02.610193+00:00"
+  "last_updated": "2026-12-17T19:14:31.490309+00:00"
 }
