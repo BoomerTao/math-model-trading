@@ -2,20 +2,20 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "CEG": {
-      "qty": 113.14633688446783,
-      "avg_price": 252.12599999999998,
-      "entry_time": "2026-12-17 20:59:49 UTC"
+    "MSFT": {
+      "qty": 64.88785633181254,
+      "avg_price": 439.41961221313477,
+      "entry_time": "2026-12-18 18:22:44 UTC"
     },
-    "AVGO": {
-      "qty": 79.05311487714371,
-      "avg_price": 360.8603326721191,
-      "entry_time": "2026-12-17 20:59:49 UTC"
+    "MDB": {
+      "qty": 105.64481858441755,
+      "avg_price": 269.8948897705078,
+      "entry_time": "2026-12-18 18:22:44 UTC"
     },
-    "SNOW": {
-      "qty": 101.52710952029085,
-      "avg_price": 280.98041633605953,
-      "entry_time": "2026-12-17 20:59:49 UTC"
+    "NTAP": {
+      "qty": 149.41148038584075,
+      "avg_price": 190.83537549591063,
+      "entry_time": "2026-12-18 18:22:44 UTC"
     }
   },
   "trade_history": [
@@ -1840,7 +1840,64 @@
       "exec_price": 280.98,
       "total_value": 28527.13,
       "reason": "Top #3 rank allocation (P(Up)=56.1%)"
+    },
+    {
+      "timestamp": "2026-12-18 18:22:44 UTC",
+      "action": "SELL",
+      "ticker": "CEG",
+      "shares": 113.1463,
+      "exec_price": 252.0,
+      "total_value": 28513.32,
+      "realized_pnl": -13.81,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-18 18:22:44 UTC",
+      "action": "SELL",
+      "ticker": "AVGO",
+      "shares": 79.0531,
+      "exec_price": 360.68,
+      "total_value": 28512.84,
+      "realized_pnl": -14.29,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-18 18:22:44 UTC",
+      "action": "SELL",
+      "ticker": "SNOW",
+      "shares": 101.5271,
+      "exec_price": 280.84,
+      "total_value": 28512.82,
+      "realized_pnl": -14.31,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-18 18:22:44 UTC",
+      "action": "BUY",
+      "ticker": "MSFT",
+      "shares": 64.8879,
+      "exec_price": 439.42,
+      "total_value": 28513.0,
+      "reason": "Top #1 rank allocation (P(Up)=52.5%)"
+    },
+    {
+      "timestamp": "2026-12-18 18:22:44 UTC",
+      "action": "BUY",
+      "ticker": "MDB",
+      "shares": 105.6448,
+      "exec_price": 269.89,
+      "total_value": 28513.0,
+      "reason": "Top #2 rank allocation (P(Up)=45.5%)"
+    },
+    {
+      "timestamp": "2026-12-18 18:22:44 UTC",
+      "action": "BUY",
+      "ticker": "NTAP",
+      "shares": 149.4115,
+      "exec_price": 190.84,
+      "total_value": 28513.0,
+      "reason": "Top #3 rank allocation (P(Up)=51.3%)"
     }
   ],
-  "last_updated": "2026-12-17T20:59:49.662115+00:00"
+  "last_updated": "2026-12-18T18:22:44.280941+00:00"
 }
