@@ -1,6 +1,6 @@
 {
   "initial_cash": 100000.0,
-  "cash": 0.0,
+  "cash": 0.46,
   "positions": {
     "MSFT": {
       "qty": 64.88785633181254,
@@ -12,10 +12,10 @@
       "avg_price": 269.8948897705078,
       "entry_time": "2026-12-18 18:22:44 UTC"
     },
-    "NTAP": {
-      "qty": 149.41148038584075,
-      "avg_price": 190.83537549591063,
-      "entry_time": "2026-12-18 18:22:44 UTC"
+    "ASML": {
+      "qty": 20.401612923665603,
+      "avg_price": 1396.8980511474608,
+      "entry_time": "2026-12-18 19:11:36 UTC"
     }
   },
   "trade_history": [
@@ -1897,7 +1897,26 @@
       "exec_price": 190.84,
       "total_value": 28513.0,
       "reason": "Top #3 rank allocation (P(Up)=51.3%)"
+    },
+    {
+      "timestamp": "2026-12-18 19:11:36 UTC",
+      "action": "SELL",
+      "ticker": "NTAP",
+      "shares": 149.4115,
+      "exec_price": 190.74,
+      "total_value": 28499.43,
+      "realized_pnl": -13.57,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-18 19:11:36 UTC",
+      "action": "BUY",
+      "ticker": "ASML",
+      "shares": 20.4016,
+      "exec_price": 1396.9,
+      "total_value": 28498.97,
+      "reason": "Top #3 rank allocation (P(Up)=52.8%)"
     }
   ],
-  "last_updated": "2026-12-18T18:22:44.280941+00:00"
+  "last_updated": "2026-12-18T19:11:36.429770+00:00"
 }
