@@ -1,21 +1,21 @@
 {
   "initial_cash": 100000.0,
-  "cash": 0.46,
+  "cash": 0.0,
   "positions": {
-    "MSFT": {
-      "qty": 64.88785633181254,
-      "avg_price": 439.41961221313477,
-      "entry_time": "2026-12-18 18:22:44 UTC"
-    },
     "MDB": {
       "qty": 105.64481858441755,
       "avg_price": 269.8948897705078,
       "entry_time": "2026-12-18 18:22:44 UTC"
     },
-    "ASML": {
-      "qty": 20.401612923665603,
-      "avg_price": 1396.8980511474608,
-      "entry_time": "2026-12-18 19:11:36 UTC"
+    "NTAP": {
+      "qty": 149.31323185033514,
+      "avg_price": 190.83537549591063,
+      "entry_time": "2026-12-18 20:58:21 UTC"
+    },
+    "AMAT": {
+      "qty": 87.19571254978167,
+      "avg_price": 326.73329232788086,
+      "entry_time": "2026-12-18 20:58:21 UTC"
     }
   },
   "trade_history": [
@@ -1916,7 +1916,45 @@
       "exec_price": 1396.9,
       "total_value": 28498.97,
       "reason": "Top #3 rank allocation (P(Up)=52.8%)"
+    },
+    {
+      "timestamp": "2026-12-18 20:58:21 UTC",
+      "action": "SELL",
+      "ticker": "MSFT",
+      "shares": 64.8879,
+      "exec_price": 439.2,
+      "total_value": 28498.77,
+      "realized_pnl": -14.23,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-18 20:58:21 UTC",
+      "action": "SELL",
+      "ticker": "ASML",
+      "shares": 20.4016,
+      "exec_price": 1396.2,
+      "total_value": 28484.76,
+      "realized_pnl": -14.21,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-18 20:58:21 UTC",
+      "action": "BUY",
+      "ticker": "NTAP",
+      "shares": 149.3132,
+      "exec_price": 190.84,
+      "total_value": 28494.25,
+      "reason": "Top #2 rank allocation (P(Up)=49.8%)"
+    },
+    {
+      "timestamp": "2026-12-18 20:58:21 UTC",
+      "action": "BUY",
+      "ticker": "AMAT",
+      "shares": 87.1957,
+      "exec_price": 326.73,
+      "total_value": 28489.74,
+      "reason": "Top #3 rank allocation (P(Up)=59.0%)"
     }
   ],
-  "last_updated": "2026-12-18T19:11:36.429770+00:00"
+  "last_updated": "2026-12-18T20:58:21.858756+00:00"
 }
