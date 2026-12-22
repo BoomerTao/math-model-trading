@@ -7,15 +7,15 @@
       "avg_price": 269.8948897705078,
       "entry_time": "2026-12-18 18:22:44 UTC"
     },
-    "NTAP": {
-      "qty": 149.31323185033514,
-      "avg_price": 190.83537549591063,
-      "entry_time": "2026-12-18 20:58:21 UTC"
+    "NVDA": {
+      "qty": 203.18757125741826,
+      "avg_price": 141.51072244262696,
+      "entry_time": "2026-12-22 20:02:12 UTC"
     },
-    "AMAT": {
-      "qty": 87.19571254978167,
-      "avg_price": 326.73329232788086,
-      "entry_time": "2026-12-18 20:58:21 UTC"
+    "MSFT": {
+      "qty": 61.44516792783698,
+      "avg_price": 458.9893897705078,
+      "entry_time": "2026-12-22 20:02:12 UTC"
     }
   },
   "trade_history": [
@@ -1954,7 +1954,45 @@
       "exec_price": 326.73,
       "total_value": 28489.74,
       "reason": "Top #3 rank allocation (P(Up)=59.0%)"
+    },
+    {
+      "timestamp": "2026-12-22 20:02:12 UTC",
+      "action": "SELL",
+      "ticker": "NTAP",
+      "shares": 149.3132,
+      "exec_price": 190.74,
+      "total_value": 28480.69,
+      "realized_pnl": -13.56,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-22 20:02:12 UTC",
+      "action": "SELL",
+      "ticker": "AMAT",
+      "shares": 87.1957,
+      "exec_price": 326.57,
+      "total_value": 28475.21,
+      "realized_pnl": -14.53,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-22 20:02:12 UTC",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 203.1876,
+      "exec_price": 141.51,
+      "total_value": 28753.22,
+      "reason": "Top #2 rank allocation (P(Up)=59.4%)"
+    },
+    {
+      "timestamp": "2026-12-22 20:02:12 UTC",
+      "action": "BUY",
+      "ticker": "MSFT",
+      "shares": 61.4452,
+      "exec_price": 458.99,
+      "total_value": 28202.68,
+      "reason": "Top #3 rank allocation (P(Up)=53.6%)"
     }
   ],
-  "last_updated": "2026-12-18T20:58:21.858756+00:00"
+  "last_updated": "2026-12-22T20:02:12.991414+00:00"
 }
