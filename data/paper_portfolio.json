@@ -12,10 +12,10 @@
       "avg_price": 399.98990354919425,
       "entry_time": "2026-12-22 20:30:54 UTC"
     },
-    "STX": {
-      "qty": 46.02160876268615,
-      "avg_price": 611.9858326721192,
-      "entry_time": "2026-12-23 19:43:43 UTC"
+    "ORCL": {
+      "qty": 232.57243244291547,
+      "avg_price": 121.04049335861205,
+      "entry_time": "2026-12-23 20:08:28 UTC"
     }
   },
   "trade_history": [
@@ -2058,7 +2058,26 @@
       "exec_price": 611.99,
       "total_value": 28164.57,
       "reason": "Top #3 rank allocation (P(Up)=62.0%)"
+    },
+    {
+      "timestamp": "2026-12-23 20:08:28 UTC",
+      "action": "SELL",
+      "ticker": "STX",
+      "shares": 46.0216,
+      "exec_price": 611.68,
+      "total_value": 28150.68,
+      "realized_pnl": -13.89,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-23 20:08:28 UTC",
+      "action": "BUY",
+      "ticker": "ORCL",
+      "shares": 232.5724,
+      "exec_price": 121.04,
+      "total_value": 28150.68,
+      "reason": "Top #2 rank allocation (P(Up)=51.7%)"
     }
   ],
-  "last_updated": "2026-12-23T19:43:43.682117+00:00"
+  "last_updated": "2026-12-23T20:08:28.633253+00:00"
 }
