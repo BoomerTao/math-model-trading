@@ -7,15 +7,15 @@
       "avg_price": 399.98990354919425,
       "entry_time": "2026-12-22 20:30:54 UTC"
     },
-    "ORCL": {
-      "qty": 235.03524660073683,
-      "avg_price": 121.0073647401546,
-      "entry_time": "2026-12-23 20:08:28 UTC"
-    },
     "ARM": {
       "qty": 150.2868452887802,
       "avg_price": 187.69380610656737,
       "entry_time": "2026-12-24 19:40:46 UTC"
+    },
+    "CRWV": {
+      "qty": 509.74501137557735,
+      "avg_price": 55.767871679306026,
+      "entry_time": "2026-12-24 20:11:07 UTC"
     }
   },
   "trade_history": [
@@ -2105,7 +2105,26 @@
       "exec_price": 117.88,
       "total_value": 290.31,
       "reason": "Top #3 rank allocation (P(Up)=50.1%)"
+    },
+    {
+      "timestamp": "2026-12-24 20:11:07 UTC",
+      "action": "SELL",
+      "ticker": "ORCL",
+      "shares": 235.0352,
+      "exec_price": 120.95,
+      "total_value": 28427.39,
+      "realized_pnl": -13.6,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-24 20:11:07 UTC",
+      "action": "BUY",
+      "ticker": "CRWV",
+      "shares": 509.745,
+      "exec_price": 55.77,
+      "total_value": 28427.39,
+      "reason": "Top #1 rank allocation (P(Up)=66.7%)"
     }
   ],
-  "last_updated": "2026-12-24T19:40:46.101464+00:00"
+  "last_updated": "2026-12-24T20:11:07.032459+00:00"
 }
