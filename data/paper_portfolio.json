@@ -2,11 +2,6 @@
   "initial_cash": 100000.0,
   "cash": 0.0,
   "positions": {
-    "STX": {
-      "qty": 47.30697107567753,
-      "avg_price": 601.3305443115235,
-      "entry_time": "2026-12-25 19:28:22 UTC"
-    },
     "WDC": {
       "qty": 79.03080045534422,
       "avg_price": 359.9498740081787,
@@ -16,6 +11,11 @@
       "qty": 236.86196263501571,
       "avg_price": 120.1000209159851,
       "entry_time": "2026-12-25 19:28:22 UTC"
+    },
+    "ARM": {
+      "qty": 153.78899867406994,
+      "avg_price": 184.88238828277588,
+      "entry_time": "2026-12-25 20:02:40 UTC"
     }
   },
   "trade_history": [
@@ -2181,7 +2181,26 @@
       "exec_price": 120.1,
       "total_value": 28447.13,
       "reason": "Top #3 rank allocation (P(Up)=50.7%)"
+    },
+    {
+      "timestamp": "2026-12-25 20:02:40 UTC",
+      "action": "SELL",
+      "ticker": "STX",
+      "shares": 47.307,
+      "exec_price": 601.03,
+      "total_value": 28432.88,
+      "realized_pnl": -14.25,
+      "reason": "Rotated out of top 3 ranked momentum stocks"
+    },
+    {
+      "timestamp": "2026-12-25 20:02:40 UTC",
+      "action": "BUY",
+      "ticker": "ARM",
+      "shares": 153.789,
+      "exec_price": 184.88,
+      "total_value": 28432.88,
+      "reason": "Top #1 rank allocation (P(Up)=52.2%)"
     }
   ],
-  "last_updated": "2026-12-25T19:28:22.369336+00:00"
+  "last_updated": "2026-12-25T20:02:40.378339+00:00"
 }
